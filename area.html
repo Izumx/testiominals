@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <div class="grid grid-cols-4 grid-rows-2 gap-4">
+  <!-- This item spans 2 columns and 2 rows -->
+  <div class="col-span-2 row-span-1 bg-black">Area A</div>
+
+  <!-- This item starts at column 3 and spans 2 rows -->
+  <div class="col-start-3 row-span-1 bg-purple-400">Area B</div>
+  <div class="col-start-4 row-span-2 bg-slate-800"></div>
+  <div class="col-start-1 col-span-1 bg-slate-800"></div>
+
+  <!-- This item starts at column 1, row 3, and spans 4 columns -->
+  <div class="col-start-2 col-span-2 bg-emerald-700">Area C</div>
+  
+</div>
+</body>
+</html>
